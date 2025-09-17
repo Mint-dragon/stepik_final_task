@@ -7,7 +7,7 @@ from selenium.webdriver.chrome.service import Service
 
 
 @pytest.fixture
-def driver():
+def browser():
     options = Options()
     options.add_argument("--incognito")
     service = Service(executable_path=r"E:\autotests\stepik_final_task\chromedriver.exe")

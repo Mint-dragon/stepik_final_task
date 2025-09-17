@@ -1,0 +1,11 @@
+from pages.product_page import ProductPage
+
+class TestProductPage:
+    
+    def test_guest_can_add_product_to_basket(self, browser):
+        page = ProductPage(browser, ProductPage.product_page_url)
+        page.open()
+        page.add_to_basket()
+        page.should_be_correct_product_name()
+        page.should_be_correct_product_price()
+    
