@@ -3,7 +3,7 @@ from pages.locators import ProductPageLocators
 
 class ProductPage(BasePage):
 
-    product_page_url = "http://selenium1py.pythonanywhere.com/ru/catalogue/the-shellcoders-handbook_209/?promo=newYear"
+    product_page_url = "http://selenium1py.pythonanywhere.com/catalogue/coders-at-work_207/"
 
     def add_to_basket(self):
         add_to_basket_button = self.browser.find_element(*ProductPageLocators.ADD_TO_BASKET_BUTTON)
